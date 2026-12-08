@@ -8,14 +8,11 @@ I'm a backend and systems-focused software engineer interested in understanding 
 
 ### ⚙️ Currently Building
 
-- **OpsPulse — API Uptime & Monitoring Platform** — A full-stack monitoring platform that allows developers to track API availability, response times, and incidents. Exploring scheduled health checks, background job processing, failure detection, incident lifecycle management, and historical performance analytics.
-
 - **Unix Utilities in C** — Rebuilding core command-line utilities to develop a deeper understanding of system calls, process control, file operations, and systems programming.
 
 ### 🔭 Future Exploration
 
 - **CMF Buds Linux Controller** — A custom Linux CLI utility to control active noise cancellation (ANC) and device settings on CMF earbuds over Bluetooth.
-- **Opus Pulse** - a distributed API uptime and incident monitoring platform
 - **Swoosh** — A lightweight peer-to-peer file-sharing utility built specifically for Linux environments using Go.
 
 
